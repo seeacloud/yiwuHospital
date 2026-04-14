@@ -1,0 +1,413 @@
+body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: "Microsoft YaHei";
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.app-title {
+  text-align: center;
+  margin: 10px;
+  color: #666;
+  font-weight: normal;
+}
+
+.main-con {
+  width: 400px;
+  border: 1px solid #ddd;
+  margin: 20px;
+  padding-bottom: 50px;
+  border-radius: 10px;
+  padding-top: 20px;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.btn-advanced {
+  display: none;
+}
+
+.btn-group-flex {
+  display: flex;
+}
+
+.btn {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  line-height: 100px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.btn:active {
+  background: deepskyblue;
+}
+
+.btn:hover {
+  background: dodgerblue;
+  color: #fff;
+}
+
+.title-version {
+  text-align: center;
+  color: #999;
+  font-weight: normal;
+  margin: 0;
+}
+
+.input-group {
+  position: relative;
+  margin: 20px 0;
+  padding: 0 20px;
+  height: 100px;
+}
+
+.input-group .btn {
+  position: absolute;
+  right: 10px;
+}
+
+.input-group input {
+  margin-top: 25px;
+  height: 50px;
+  border: none;
+  background: none;
+  margin-left: 10px;
+  font-size: 24px;
+  width: 210px;
+  text-align: center;
+  outline: none;
+}
+
+#input-wrap {
+  width: 230px;
+  display: inline-block;
+  height: 100px;
+  border: 1px solid #ddd;
+  border-radius: 50px;
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  z-index: 9999;
+  background: #333;
+  text-align: center;
+}
+
+.cover input {
+  width: 200px;
+}
+
+.panel-lisence {
+  display: inline-block;
+  width: 200px;
+  text-align: center;
+}
+
+#code-confirm {
+  margin-top: 20px;
+  display: inline-block;
+  width: 200px;
+  text-align: center;
+  background: #fff;
+  cursor: pointer;
+}
+
+#code-confirm:active {
+  background: #eee;
+}
+
+.btn-ctrl {
+  width: 50px;
+  height: auto;
+  position: absolute;
+  z-index: 9999;
+}
+
+.btn-ctrl:active {
+  transform: scale(0.9);
+}
+
+#btn-prev {
+  top: 900px;
+  left: 20px;
+}
+
+#btn-next {
+  top: 900px;
+  right: 20px;
+}
+
+#btn-home {
+  bottom: 50px;
+  left: 515px;
+}
+
+#bg-img {
+  position: absolute;
+  height: 1920px;
+  width: auto;
+}
+
+video {
+  width: 1080px;
+  height: 1920px;
+  object-fit: fill;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9;
+}
+
+.swiper-box {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+}
+
+.swiper-slide img {
+  height: 1920px;
+  width: 1080px;
+}
+
+#close-btn {
+  display: inline-block;
+  width: 200px;
+  height: 200px;
+  position: fixed;
+  z-index: 999;
+  opacity: 0;
+  background: #ddd;
+  left: 0;
+  top: 0;
+}
+
+#dev-btn {
+  display: block;
+  position: absolute;
+  z-index: 9999;
+  width: 200px;
+  height: 200px;
+  opacity: 0;
+  background: red;
+  right: 0;
+  top: 0;
+}
+
+.btns-con {
+  width: 1080px;
+  height: 1920px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 99;
+  padding-top: 166px;
+}
+
+.btn-index {
+  display: block;
+  width: 1080px;
+  height: 150px;
+  background: blue;
+  opacity: 0.5;
+  border-top: 1px solid red;
+}
+
+#btn-2 {
+  margin-top: 1px;
+  margin-left: 190px;
+}
+
+#btn-3 {
+  margin-top: 1px;
+}
+
+#btn-4 {
+  margin-top: 17px;
+}
+
+#btn-5 {
+  margin-top: 26px;
+}
+
+#btn-6 {
+  margin-top: 29px;
+}
+
+#btn-7 {
+  margin-top: 30px;
+}
+
+#btn-8 {
+  margin-top: 26px;
+}
+
+#btn-9 {
+  margin-top: 27px;
+  margin-left: 190px;
+}
+
+#btn-10 {
+  margin-top: 1px;
+}
+
+#doctor-swiper-con {
+  width: 1080px;
+  height: 1920px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  display: none;
+}
+
+.swiper-container {
+  width: 1080px;
+  height: 1920px;
+  background: #000;
+}
+
+#img-prev {
+  position: absolute;
+  left: 120px;
+  bottom: 50px;
+  z-index: 9;
+  width: 170px;
+  outline: none;
+}
+
+#img-next {
+  position: absolute;
+  right: 500px;
+  bottom: 50px;
+  z-index: 9;
+  width: 170px;
+  outline: none;
+}
+
+#img-home {
+  position: absolute;
+  right: 20px;
+  bottom: 50px;
+  width: 170px;
+  z-index: 9;
+}
+
+#img-return {
+  position: absolute;
+  right: 150px;
+  bottom: 50px;
+  width: 170px;
+  z-index: 9;
+}
+
+#doctor-intro-btn {
+  position: absolute;
+  right: 50px;
+  bottom: 407px;
+  width: 200px;
+  height: 100px;
+  background: red;
+  opacity: 0.5;
+  z-index: 9;
+}
+
+.sec-btn-group {
+  position: absolute;
+  width: 1080px;
+  height: 200px;
+  background: green;
+  opacity: 0.5;
+  z-index: 9;
+  bottom: 160px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.padding-3 {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.padding-4 {
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.padding-5 {
+  padding-left: 100px;
+  padding-right: 100px;
+
+}
+
+.padding-8 {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.sec-btn {
+  width: 100px;
+  height: 200px;
+  background: red;
+  opacity: 0.5;
+  border-right: 1px solid #ddd;
+}
+
+.sec-btn-group-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  grid-column-gap: 10px;
+  grid-row-gap: 12px;
+  height: 1022px;
+  width: 1080px;
+  top: 526px;
+  padding-left: 126px;
+  padding-right: 126px;
+}
+
+.sec-btn-grid-item {
+  width: 275px;
+  height: 82px;
+  background: red;
+  opacity: 0.5;
+}
+
+#video-screen-saver {
+  width: 1080px;
+  height: 1920px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 101;
+}
+
+.btn-opacity-0 {
+  opacity: 0 !important;
+}
+
+
+/*# sourceMappingURL=style.css.map */

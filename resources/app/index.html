@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>PronexServer V3.0</title>
+    <!-- https://electronjs.org/docs/tutorial/security#csp-meta-tag -->
+    <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline';"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./swiper-4.5.3/css/swiper.min.css">
+</head>
+<body>
+
+<div id="close-btn"></div>
+<div id="dev-btn"></div>
+
+
+
+<video src="./img/index.mp4" autoplay muted loop id="video-main" style="display: none" ></video>
+<video src="./img/screenSaver.mp4" autoplay loop id="video-screen-saver"></video>
+
+<div class="btns-con" style="display:none;">
+
+    <div class="btn-index" id="btn-1" data-intropagenum="2" data-btnnum="4" data-doc-num="10"></div>
+    <div class="btn-index" id="btn-2" data-intropagenum="1" data-btnnum="5" data-doc-num="6"></div>
+    <div class="btn-index" id="btn-3" data-intropagenum="1" data-btnnum="8" data-doc-num="9"></div>
+    <div class="btn-index" id="btn-4" data-intropagenum="2" data-btnnum="4" data-doc-num="6"></div>
+    <div class="btn-index" id="btn-5" data-intropagenum="1" data-btnnum="5" data-doc-num="7"></div>
+    <div class="btn-index" id="btn-6" data-intropagenum="1" data-btnnum="3" data-doc-num="9"></div>
+    <div class="btn-index" id="btn-7" data-intropagenum="1" data-btnnum="4" data-doc-num="10"></div>
+    <div class="btn-index" id="btn-8" data-intropagenum="1" data-btnnum="5" data-doc-num="8"></div>
+    <div class="btn-index" id="btn-9" data-intropagenum="1" data-btnnum="3" data-doc-num="5"></div>
+    <div class="btn-index" id="btn-10" data-intropagenum="1" data-btnnum="30" data-doc-num="65"></div>
+</div>
+
+<div id="doctor-swiper-con" style="display:none;">
+
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

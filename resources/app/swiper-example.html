@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Swiper Navigation Example</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <style>
+        .swiper {
+            width: 100%;
+            height: 100vh;
+        }
+        
+        .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            background: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: #fff;
+            background: rgba(0, 0, 0, 0.5);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            /* Remove highlight effect */
+            outline: none;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        .swiper-button-next:after,
+        .swiper-button-prev:after {
+            font-size: 20px;
+        }
+
+        /* Remove focus outline */
+        .swiper-button-next:focus,
+        .swiper-button-prev:focus {
+            outline: none;
+        }
+
+        /* Remove active state highlight */
+        .swiper-button-next:active,
+        .swiper-button-prev:active {
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        /* Hide prev button by default */
+        .swiper-button-prev {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Swiper -->
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+                <img src="path/to/image1.jpg" alt="Slide 1">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image2.jpg" alt="Slide 2">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image3.jpg" alt="Slide 3">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image4.jpg" alt="Slide 4">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image5.jpg" alt="Slide 5">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image6.jpg" alt="Slide 6">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image7.jpg" alt="Slide 7">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image8.jpg" alt="Slide 8">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image9.jpg" alt="Slide 9">
+            </div>
+            <div class="swiper-slide">
+                <img src="path/to/image10.jpg" alt="Slide 10">
+            </div>
+        </div>
+        
+        <!-- Navigation buttons -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    
+    <!-- Initialize Swiper -->
+    <script>
+        const swiper = new Swiper('.swiper', {
+            // Optional parameters
+            direction: 'horizontal',
+            loop: false, // Disable loop to properly handle first slides
+            
+            // Navigation arrows
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            
+            // Auto play (optional)
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            
+            // Effect (optional)
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            }
+        });
+
+        // Function to handle prev button visibility
+        function updatePrevButtonVisibility() {
+            const prevButton = document.querySelector('.swiper-button-prev');
+            // Hide prev button for first two slides (index 0 and 1)
+            if (swiper.activeIndex <= 1) {
+                prevButton.style.display = 'none';
+            } else {
+                prevButton.style.display = 'block';
+            }
+        }
+
+        // Update button visibility on slide change
+        swiper.on('slideChange', function () {
+            updatePrevButtonVisibility();
+        });
+
+        // Initial button visibility check
+        updatePrevButtonVisibility();
+
+        // You can also control swiper programmatically
+        function goToNextSlide() {
+            swiper.slideNext();
+        }
+
+        function goToPrevSlide() {
+            swiper.slidePrev();
+        }
+
+        // Example of keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                goToNextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                goToPrevSlide();
+            }
+        });
+    </script>
+</body>
+</html> 

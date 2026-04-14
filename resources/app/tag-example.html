@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Div Tags Example</title>
+    <style>
+        .item {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ccc;
+        }
+        
+        /* Style based on data-tag attribute */
+        [data-tag="important"] {
+            border-left: 4px solid red;
+        }
+        
+        [data-tag="normal"] {
+            border-left: 4px solid green;
+        }
+        
+        [data-tag="urgent"] {
+            border-left: 4px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <!-- Example 1: Using data-* attributes (recommended) -->
+    <div class="item" data-tag="important" data-category="news" data-priority="high">
+        Important News Item
+    </div>
+
+    <!-- Example 2: Multiple data attributes -->
+    <div class="item" data-tag="normal" data-category="updates" data-priority="medium">
+        Normal Update Item
+    </div>
+
+    <!-- Example 3: Using custom attributes -->
+    <div class="item" tag="urgent" category="alerts" priority="high">
+        Urgent Alert Item
+    </div>
+
+    <!-- Example 4: Nested divs with different tags -->
+    <div class="item" data-tag="important">
+        Parent Item
+        <div class="item" data-tag="normal">
+            Child Item
+        </div>
+    </div>
+</body>
+</html> 

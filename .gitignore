@@ -1,0 +1,43 @@
+# Electron runtime binaries
+*.exe
+*.dll
+*.pak
+*.bin
+*.dat
+locales/
+swiftshader/
+vk_swiftshader_icd.json
+LICENSE.electron.txt
+LICENSES.chromium.html
+
+# Node modules
+resources/app/node_modules/
+
+# IDE
+.idea/
+
+# Backups
+resources/app/bak/
+resources/app/*副本*
+resources/app/义乌医院*备份*/
+
+# Baidu cloud config
+*.baiduyun.*.cfg
+
+# License state
+lscky.json
+
+# CSS sourcemap
+resources/app/style.css.map
+
+# Large video files (>100MB GitHub limit)
+resources/app/img/*.mp4
+
+# Claude Code local settings
+.claude/
+
+# Windows thumbnails
+Thumbs.db
+
+# Dev scratch files
+resources/app/string-example.js
